@@ -1,0 +1,282 @@
+[
+  {
+    "pixel": [
+      776.0114135742188,
+      361.3717956542969
+    ],
+    "physical": [
+      50.0,
+      20.0
+    ],
+    "row": 4,
+    "col": 10,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      614.4007568359375,
+      453.56707763671875
+    ],
+    "physical": [
+      35.0,
+      35.0
+    ],
+    "row": 7,
+    "col": 7,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      813.6207885742188,
+      231.0028839111328
+    ],
+    "physical": [
+      50.0,
+      5.0
+    ],
+    "row": 1,
+    "col": 10,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      517.73876953125,
+      293.612060546875
+    ],
+    "physical": [
+      20.0,
+      20.0
+    ],
+    "row": 4,
+    "col": 4,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      549.5985107421875,
+      160.15835571289062
+    ],
+    "physical": [
+      20.0,
+      5.0
+    ],
+    "row": 1,
+    "col": 4,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      863.4684448242188,
+      517.55126953125
+    ],
+    "physical": [
+      65.0,
+      35.0
+    ],
+    "row": 7,
+    "col": 13,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      582.9335327148438,
+      573.4859619140625
+    ],
+    "physical": [
+      35.0,
+      50.0
+    ],
+    "row": 10,
+    "col": 7,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      902.332275390625,
+      394.9026184082031
+    ],
+    "physical": [
+      65.0,
+      20.0
+    ],
+    "row": 4,
+    "col": 13,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      682.3595581054688,
+      195.51596069335938
+    ],
+    "physical": [
+      35.0,
+      5.0
+    ],
+    "row": 1,
+    "col": 7,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      647.5542602539062,
+      327.521240234375
+    ],
+    "physical": [
+      35.0,
+      20.0
+    ],
+    "row": 4,
+    "col": 7,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      387.1332092285156,
+      259.8546447753906
+    ],
+    "physical": [
+      5.0,
+      20.0
+    ],
+    "row": 4,
+    "col": 1,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      739.9183959960938,
+      485.74053955078125
+    ],
+    "physical": [
+      50.0,
+      35.0
+    ],
+    "row": 7,
+    "col": 10,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      416.015625,
+      125.27127838134766
+    ],
+    "physical": [
+      5.0,
+      5.0
+    ],
+    "row": 1,
+    "col": 1,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      942.5214233398438,
+      266.4972839355469
+    ],
+    "physical": [
+      65.0,
+      5.0
+    ],
+    "row": 1,
+    "col": 13,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      487.5901184082031,
+      421.0396728515625
+    ],
+    "physical": [
+      20.0,
+      35.0
+    ],
+    "row": 7,
+    "col": 4,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      459.2664489746094,
+      542.3746948242188
+    ],
+    "physical": [
+      20.0,
+      50.0
+    ],
+    "row": 10,
+    "col": 4,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      360.1529541015625,
+      388.46112060546875
+    ],
+    "physical": [
+      5.0,
+      35.0
+    ],
+    "row": 7,
+    "col": 1,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      335.05657958984375,
+      510.7022705078125
+    ],
+    "physical": [
+      5.0,
+      50.0
+    ],
+    "row": 10,
+    "col": 1,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      705.4603271484375,
+      604.2197265625
+    ],
+    "physical": [
+      50.0,
+      50.0
+    ],
+    "row": 10,
+    "col": 10,
+    "encoded": true,
+    "center_method": "bullseye"
+  },
+  {
+    "pixel": [
+      826.18896484375,
+      634.2423095703125
+    ],
+    "physical": [
+      65.0,
+      50.0
+    ],
+    "row": 10,
+    "col": 13,
+    "encoded": true,
+    "center_method": "bullseye"
+  }
+]

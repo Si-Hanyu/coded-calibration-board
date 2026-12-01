@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calibboard"
+version = "1.0.0"
+description = "Encoded checkerboard generation, decoding, and planar calibration"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24,<3",
+    "opencv-python-headless>=4.8,<5",
+    "Pillow>=10.0",
+    "reedsolo>=1.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+calibboard = "calibboard.cli:main"
+calibboard-gui = "calibboard.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["calibboard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=.test-output"

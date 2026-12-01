@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "tabs": 5,
+  "steps": [
+    "generate",
+    "decode",
+    "calibrate",
+    "map-cameras"
+  ],
+  "decoded_points": 56,
+  "calibration_max_error_px": 0.27588905598114194,
+  "inliers_a": 56,
+  "inliers_b": 56
+}

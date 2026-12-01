@@ -1,0 +1,5 @@
+include VERSION
+include CALIBRATION_GUIDE.md
+include main.py
+recursive-include examples *.py
+recursive-include tests *.py

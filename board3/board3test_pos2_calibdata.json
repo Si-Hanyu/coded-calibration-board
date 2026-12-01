@@ -1,0 +1,2676 @@
+[
+  {
+    "pixel": [
+      760.9944458007812,
+      200.3035125732422
+    ],
+    "physical": [
+      3.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      489.4371032714844,
+      377.5269470214844
+    ],
+    "physical": [
+      -3.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      666.4526977539062,
+      325.5260314941406
+    ],
+    "physical": [
+      0.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      707.3037719726562,
+      313.5133972167969
+    ],
+    "physical": [
+      1.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      574.9324340820312,
+      822.9583129882812
+    ],
+    "physical": [
+      -4.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      679.5932006835938,
+      371.9500732421875
+    ],
+    "physical": [
+      0.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      661.0,
+      783.0
+    ],
+    "physical": [
+      -2.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      946.9540405273438,
+      604.9555053710938
+    ],
+    "physical": [
+      5.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      878.5408325195312,
+      635.418701171875
+    ],
+    "physical": [
+      3.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      470.0548095703125,
+      654.4937744140625
+    ],
+    "physical": [
+      -5.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      594.81689453125,
+      398.46405029296875
+    ],
+    "physical": [
+      -1.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      604.8471069335938,
+      757.294189453125
+    ],
+    "physical": [
+      -3.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      821.1556396484375,
+      422.872314453125
+    ],
+    "physical": [
+      3.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      387.3259582519531,
+      742.4920043945312
+    ],
+    "physical": [
+      -7.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      506.42889404296875,
+      265.4564208984375
+    ],
+    "physical": [
+      -2.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      472.21868896484375,
+      491.03350830078125
+    ],
+    "physical": [
+      -4.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      819.5438232421875,
+      566.3587646484375
+    ],
+    "physical": [
+      2.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      622.4367065429688,
+      492.5643005371094
+    ],
+    "physical": [
+      -1.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      620.5,
+      647.5
+    ],
+    "physical": [
+      -2.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      926.9814453125,
+      385.7444152832031
+    ],
+    "physical": [
+      6.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      917.6024169921875,
+      206.0102996826172
+    ],
+    "physical": [
+      7.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      304.42926025390625,
+      489.2444763183594
+    ],
+    "physical": [
+      -7.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      780.4362182617188,
+      727.51025390625
+    ],
+    "physical": [
+      0.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      636.013671875,
+      538.946044921875
+    ],
+    "physical": [
+      -1.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      692.6126098632812,
+      417.8761291503906
+    ],
+    "physical": [
+      0.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      745.2379150390625,
+      449.53125
+    ],
+    "physical": [
+      1.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      1001.575927734375,
+      536.4081420898438
+    ],
+    "physical": [
+      7.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      689.0655517578125,
+      719.8377075195312
+    ],
+    "physical": [
+      -1.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      969.3922729492188,
+      550.1971435546875
+    ],
+    "physical": [
+      6.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      407.82781982421875,
+      456.9707336425781
+    ],
+    "physical": [
+      -5.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      797.42041015625,
+      335.0590515136719
+    ],
+    "physical": [
+      3.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      592.8818359375,
+      554.8886108398438
+    ],
+    "physical": [
+      -2.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      949.7509765625,
+      332.58563232421875
+    ],
+    "physical": [
+      7.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      981.0935668945312,
+      456.0
+    ],
+    "physical": [
+      7.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      338.1035461425781,
+      592.1961059570312
+    ],
+    "physical": [
+      -7.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      596.6854858398438,
+      242.320556640625
+    ],
+    "physical": [
+      -0.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      718.3355712890625,
+      508.5295104980469
+    ],
+    "physical": [
+      0.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      859.0,
+      269.0
+    ],
+    "physical": [
+      5.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle_grid_corrected"
+  },
+  {
+    "pixel": [
+      743.5018310546875,
+      597.3678588867188
+    ],
+    "physical": [
+      0.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      373.3476257324219,
+      523.8246459960938
+    ],
+    "physical": [
+      -6.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle_grid_corrected"
+  },
+  {
+    "pixel": [
+      535.8820190429688,
+      363.86346435546875
+    ],
+    "physical": [
+      -2.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      610.5341796875,
+      290.3412780761719
+    ],
+    "physical": [
+      -0.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      703.7479248046875,
+      613.5562744140625
+    ],
+    "physical": [
+      -0.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      452.5582275390625,
+      770.51953125
+    ],
+    "physical": [
+      -6.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      836.0108642578125,
+      181.12347412109375
+    ],
+    "physical": [
+      5.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      405.5257568359375,
+      624.064208984375
+    ],
+    "physical": [
+      -6.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      533.8712158203125,
+      523.587158203125
+    ],
+    "physical": [
+      -3.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      409.99176025390625,
+      290.1058044433594
+    ],
+    "physical": [
+      -4.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      834.433837890625,
+      323.49420166015625
+    ],
+    "physical": [
+      4.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle_grid_corrected"
+  },
+  {
+    "pixel": [
+      485.2835693359375,
+      702.573486328125
+    ],
+    "physical": [
+      -5.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      441.47637939453125,
+      391.5865783691406
+    ],
+    "physical": [
+      -4.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      845.97216796875,
+      367.0965881347656
+    ],
+    "physical": [
+      4.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      389.50909423828125,
+      574.2026977539062
+    ],
+    "physical": [
+      -6.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      755.9981689453125,
+      641.1068725585938
+    ],
+    "physical": [
+      0.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      578.8568725585938,
+      507.8894958496094
+    ],
+    "physical": [
+      -2.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      771.6530151367188,
+      391.70208740234375
+    ],
+    "physical": [
+      2.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      906.6434326171875,
+      163.05140686035156
+    ],
+    "physical": [
+      7.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      423.56915283203125,
+      507.1143493652344
+    ],
+    "physical": [
+      -5.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      340.4569396972656,
+      421.2445373535156
+    ],
+    "physical": [
+      -6.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      990.0643310546875,
+      630.1828002929688
+    ],
+    "physical": [
+      6.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      375.71612548828125,
+      354.9632263183594
+    ],
+    "physical": [
+      -5.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      809.3837280273438,
+      379.2234802246094
+    ],
+    "physical": [
+      3.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      425.7720947265625,
+      341.1677551269531
+    ],
+    "physical": [
+      -4.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      675.9785766601562,
+      675.193603515625
+    ],
+    "physical": [
+      -1.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      434.8614807128906,
+      887.9970092773438
+    ],
+    "physical": [
+      -7.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      795.8466186523438,
+      479.8262939453125
+    ],
+    "physical": [
+      2.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      960.2550048828125,
+      374.06573486328125
+    ],
+    "physical": [
+      7.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      979.7962036132812,
+      590.323974609375
+    ],
+    "physical": [
+      6.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      519.123291015625,
+      475.45147705078125
+    ],
+    "physical": [
+      -3.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      637.8217163085938,
+      384.94366455078125
+    ],
+    "physical": [
+      -0.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      591.0,
+      711.5
+    ],
+    "physical": [
+      -3.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      694.439453125,
+      267.25927734375
+    ],
+    "physical": [
+      1.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      948.3773193359375,
+      468.62249755859375
+    ],
+    "physical": [
+      6.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      651.372314453125,
+      431.63812255859375
+    ],
+    "physical": [
+      -0.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      832.8339233398438,
+      466.24755859375
+    ],
+    "physical": [
+      3.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      504.41021728515625,
+      426.6701965332031
+    ],
+    "physical": [
+      -3.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      647.5614624023438,
+      738.2520751953125
+    ],
+    "physical": [
+      -2.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      705.5514526367188,
+      463.3405456542969
+    ],
+    "physical": [
+      0.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      958.9409790039062,
+      509.671875
+    ],
+    "physical": [
+      6.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      716.5404052734375,
+      657.9791870117188
+    ],
+    "physical": [
+      -0.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      483.0591125488281,
+      865.56787109375
+    ],
+    "physical": [
+      -6.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      799.0,
+      190.5
+    ],
+    "physical": [
+      4.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      702.0465698242188,
+      763.8654174804688
+    ],
+    "physical": [
+      -1.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      925.521484375,
+      523.2715454101562
+    ],
+    "physical": [
+      5.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      456.83740234375,
+      441.5645446777344
+    ],
+    "physical": [
+      -4.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      562.740966796875,
+      618.493408203125
+    ],
+    "physical": [
+      -3.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      729.2086791992188,
+      701.9227294921875
+    ],
+    "physical": [
+      -0.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      731.06103515625,
+      553.0851440429688
+    ],
+    "physical": [
+      0.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      421.3684387207031,
+      673.4564819335938
+    ],
+    "physical": [
+      -6.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      855.8927612304688,
+      551.5
+    ],
+    "physical": [
+      3.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      957.536376953125,
+      645.3992919921875
+    ],
+    "physical": [
+      5.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      624.3643798828125,
+      337.9266357421875
+    ],
+    "physical": [
+      -0.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      287.3551940917969,
+      436.9429016113281
+    ],
+    "physical": [
+      -7.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      883.1207885742188,
+      215.5226287841797
+    ],
+    "physical": [
+      6.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      783.7982177734375,
+      436.0598449707031
+    ],
+    "physical": [
+      2.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      867.3162231445312,
+      593.6231689453125
+    ],
+    "physical": [
+      3.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      269.8821105957031,
+      384.0350341796875
+    ],
+    "physical": [
+      -7.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      618.5521240234375,
+      802.6546630859375
+    ],
+    "physical": [
+      -3.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      769.935546875,
+      538.088623046875
+    ],
+    "physical": [
+      1.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      924.07421875,
+      660.7621459960938
+    ],
+    "physical": [
+      4.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      634.1209716796875,
+      693.0181884765625
+    ],
+    "physical": [
+      -2.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      741.9094848632812,
+      745.5064697265625
+    ],
+    "physical": [
+      -0.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      580.80615234375,
+      350.6189880371094
+    ],
+    "physical": [
+      -1.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      391.9088439941406,
+      406.2122802734375
+    ],
+    "physical": [
+      -5.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      928.502685546875,
+      248.58706665039062
+    ],
+    "physical": [
+      7.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      500.2350158691406,
+      750.2763061523438
+    ],
+    "physical": [
+      -5.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      529.8303833007812,
+      843.8442993164062
+    ],
+    "physical": [
+      -5.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      871.7471923828125,
+      171.90957641601562
+    ],
+    "physical": [
+      6.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      822.6341552734375,
+      279.5957946777344
+    ],
+    "physical": [
+      4.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      606.7145385742188,
+      601.4727783203125
+    ],
+    "physical": [
+      -2.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle_grid_corrected"
+  },
+  {
+    "pixel": [
+      371.15771484375,
+      693.0016479492188
+    ],
+    "physical": [
+      -7.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      608.582275390625,
+      445.7730407714844
+    ],
+    "physical": [
+      -1.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      467.9626159667969,
+      818.3729858398438
+    ],
+    "physical": [
+      -6.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      902.2965698242188,
+      578.68310546875
+    ],
+    "physical": [
+      4.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      560.7857055664062,
+      776.9783325195312
+    ],
+    "physical": [
+      -4.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      937.655029296875,
+      427.4784851074219
+    ],
+    "physical": [
+      6.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      831.3521728515625,
+      609.05517578125
+    ],
+    "physical": [
+      2.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      403.43182373046875,
+      791.5072021484375
+    ],
+    "physical": [
+      -7.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      354.753173828125,
+      642.9371948242188
+    ],
+    "physical": [
+      -7.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      1021.7550048828125,
+      615.5506591796875
+    ],
+    "physical": [
+      7.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      550.2753295898438,
+      412.45086669921875
+    ],
+    "physical": [
+      -2.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      854.4574584960938,
+      693.2264404296875
+    ],
+    "physical": [
+      2.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      916.2221069335938,
+      343.7061462402344
+    ],
+    "physical": [
+      6.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      844.5,
+      509.1213684082031
+    ],
+    "physical": [
+      3.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      681.4495849609375,
+      220.7516326904297
+    ],
+    "physical": [
+      1.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      905.3162231445312,
+      301.3768005371094
+    ],
+    "physical": [
+      6.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      576.9677124023438,
+      665.296630859375
+    ],
+    "physical": [
+      -3.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      842.8436889648438,
+      651.425537109375
+    ],
+    "physical": [
+      2.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      548.2323608398438,
+      571.3504028320312
+    ],
+    "physical": [
+      -3.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      566.7210693359375,
+      302.4612121582031
+    ],
+    "physical": [
+      -1.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      720.0008544921875,
+      359.2135925292969
+    ],
+    "physical": [
+      1.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      747.0159301757812,
+      301.9465026855469
+    ],
+    "physical": [
+      2.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      321.28369140625,
+      540.9673461914062
+    ],
+    "physical": [
+      -7.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      564.745361328125,
+      460.3821105957031
+    ],
+    "physical": [
+      -2.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      639.621826171875,
+      231.34658813476562
+    ],
+    "physical": [
+      0.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      439.3453674316406,
+      556.6920166015625
+    ],
+    "physical": [
+      -5.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      502.3057861328125,
+      588.4207153320312
+    ],
+    "physical": [
+      -4.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      806.0215454101562,
+      667.6538696289062
+    ],
+    "physical": [
+      1.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      454.6554870605469,
+      605.8591918945312
+    ],
+    "physical": [
+      -5.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      807.8031005859375,
+      523.403076171875
+    ],
+    "physical": [
+      2.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      252.37539672851562,
+      330.3638916015625
+    ],
+    "physical": [
+      -7.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle_direction"
+  },
+  {
+    "pixel": [
+      487.4056701660156,
+      539.828369140625
+    ],
+    "physical": [
+      -4.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      794.0931396484375,
+      624.9473876953125
+    ],
+    "physical": [
+      1.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      531.8924560546875,
+      683.5496215820312
+    ],
+    "physical": [
+      -4.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      970.8682250976562,
+      415.167724609375
+    ],
+    "physical": [
+      7.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      881.5302124023438,
+      355.3506164550781
+    ],
+    "physical": [
+      5.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      323.84912109375,
+      369.1954040527344
+    ],
+    "physical": [
+      -6.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      782.0020751953125,
+      581.601806640625
+    ],
+    "physical": [
+      1.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      677.6945190429688,
+      523.4473266601562
+    ],
+    "physical": [
+      -0.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      359.2403869628906,
+      303.0223693847656
+    ],
+    "physical": [
+      -5.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      517.0418701171875,
+      636.2845458984375
+    ],
+    "physical": [
+      -4.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      514.9855346679688,
+      797.36083984375
+    ],
+    "physical": [
+      -5.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 2,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      734.3408813476562,
+      256.2441711425781
+    ],
+    "physical": [
+      2.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      773.1435546875,
+      245.70965576171875
+    ],
+    "physical": [
+      3.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      459.174560546875,
+      277.5389404296875
+    ],
+    "physical": [
+      -3.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      306.9248352050781,
+      316.60821533203125
+    ],
+    "physical": [
+      -6.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      913.3489379882812,
+      619.92236328125
+    ],
+    "physical": [
+      4.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      870.4168701171875,
+      312.3814392089844
+    ],
+    "physical": [
+      5.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      939.0304565429688,
+      290.7103271484375
+    ],
+    "physical": [
+      7.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle_grid_corrected"
+  },
+  {
+    "pixel": [
+      690.8748779296875,
+      568.8565063476562
+    ],
+    "physical": [
+      -0.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      914.659912109375,
+      481.64434814453125
+    ],
+    "physical": [
+      5.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      880.1533813476562,
+      495.3211669921875
+    ],
+    "physical": [
+      4.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      419.32110595703125,
+      839.9171142578125
+    ],
+    "physical": [
+      -7.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 0,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      894.2232666015625,
+      258.49029541015625
+    ],
+    "physical": [
+      6.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 14,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      810.9541625976562,
+      235.42869567871094
+    ],
+    "physical": [
+      4.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      437.22833251953125,
+      722.2025756835938
+    ],
+    "physical": [
+      -6.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      356.9805603027344,
+      472.9579772949219
+    ],
+    "physical": [
+      -6.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 1,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      721.9297485351562,
+      210.2738494873047
+    ],
+    "physical": [
+      2.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      857.4578247070312,
+      410.2956237792969
+    ],
+    "physical": [
+      4.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      1011.728271484375,
+      576.0472412109375
+    ],
+    "physical": [
+      7.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      664.545654296875,
+      477.8755187988281
+    ],
+    "physical": [
+      -0.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 7,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      768.165283203125,
+      684.455810546875
+    ],
+    "physical": [
+      0.5,
+      4.5
+    ],
+    "row": 10,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      552.1791381835938,
+      253.66957092285156
+    ],
+    "physical": [
+      -1.5,
+      -5.5
+    ],
+    "row": 0,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      649.4806518554688,
+      584.9519653320312
+    ],
+    "physical": [
+      -1.5,
+      1.5
+    ],
+    "row": 7,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      891.2965698242188,
+      537.31689453125
+    ],
+    "physical": [
+      4.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      521.1082153320312,
+      314.8361511230469
+    ],
+    "physical": [
+      -2.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 5,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      785.2388305664062,
+      290.5937805175781
+    ],
+    "physical": [
+      3.5,
+      -3.5
+    ],
+    "row": 2,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      936.3287963867188,
+      564.418212890625
+    ],
+    "physical": [
+      5.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      889.5874633789062,
+      676.7306518554688
+    ],
+    "physical": [
+      3.5,
+      5.5
+    ],
+    "row": 11,
+    "col": 11,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      759.2177734375,
+      346.8929748535156
+    ],
+    "physical": [
+      2.5,
+      -2.5
+    ],
+    "row": 3,
+    "col": 10,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      546.1682739257812,
+      730.5104370117188
+    ],
+    "physical": [
+      -4.5,
+      3.5
+    ],
+    "row": 9,
+    "col": 3,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      474.3688659667969,
+      327.6642150878906
+    ],
+    "physical": [
+      -3.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 4,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      662.701904296875,
+      630.1204833984375
+    ],
+    "physical": [
+      -1.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 6,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      732.7109985351562,
+      404.7752380371094
+    ],
+    "physical": [
+      1.5,
+      -1.5
+    ],
+    "row": 4,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      892.6837768554688,
+      397.6231994628906
+    ],
+    "physical": [
+      5.5,
+      -0.5
+    ],
+    "row": 5,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      757.8291015625,
+      493.9770202636719
+    ],
+    "physical": [
+      1.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 9,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      991.1987915039062,
+      496.3957824707031
+    ],
+    "physical": [
+      7.5,
+      2.5
+    ],
+    "row": 8,
+    "col": 15,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      653.2984619140625,
+      278.77606201171875
+    ],
+    "physical": [
+      0.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 8,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      868.6517944335938,
+      452.7193298339844
+    ],
+    "physical": [
+      4.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 12,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      847.457763671875,
+      225.45909118652344
+    ],
+    "physical": [
+      5.5,
+      -4.5
+    ],
+    "row": 1,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  },
+  {
+    "pixel": [
+      903.6897583007812,
+      439.7475891113281
+    ],
+    "physical": [
+      5.5,
+      0.5
+    ],
+    "row": 6,
+    "col": 13,
+    "encoded": true,
+    "center_method": "ring_circle"
+  }
+]

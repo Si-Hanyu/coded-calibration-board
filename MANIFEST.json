@@ -1,0 +1,440 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 196,
+      "sha256": "ac2eee7bf6f32b4a59f9dc8a7ff083ea0196aa21ddbd39c2c9f26584ed7d71cd"
+    },
+    {
+      "path": "board\\boardtest_0.json",
+      "bytes": 855,
+      "sha256": "d21c830b23facbeb9e5c72d81b14d662160c63e2b98a82920b9f2cd299c67784"
+    },
+    {
+      "path": "board\\boardtest_0.png",
+      "bytes": 140491,
+      "sha256": "8a35fea7be2239122e0617b1f1c4860698d859d5cbaf03e7fb96c3e2f9f9703c"
+    },
+    {
+      "path": "board\\boardtest_0_calibdata.json",
+      "bytes": 42377,
+      "sha256": "479532b16c288052c2b19b5563f98530957f864809f5aa29543e2f019ed5bdfc"
+    },
+    {
+      "path": "board\\boardtest_pos1.json",
+      "bytes": 16558,
+      "sha256": "b430d3d2f416ab365755f9eff9359a8afab2dcae7b2fd635f31f98ce928a9a6a"
+    },
+    {
+      "path": "board\\boardtest_pos1.png",
+      "bytes": 582589,
+      "sha256": "903565f3cb529f411169678ec63c40673cba9b868a322d68ec61cecad3d1e289"
+    },
+    {
+      "path": "board\\boardtest_pos1_calibdata.json",
+      "bytes": 42144,
+      "sha256": "4db7048a3546883dffaabf9f33fc2a617408a2b478b750745f48d92a085d94da"
+    },
+    {
+      "path": "board\\boardtest_pos2.json",
+      "bytes": 16566,
+      "sha256": "e29001a6e7cbdecbd43141fb30e68b7019faaffbb91b1041fab5f3cdd308ab95"
+    },
+    {
+      "path": "board\\boardtest_pos2.png",
+      "bytes": 575341,
+      "sha256": "9de68ea29c2f4ebb75516f6f1bcbff173ca12941a556c14a1e4d1a33ac304baf"
+    },
+    {
+      "path": "board\\boardtest_pos2_calibdata.json",
+      "bytes": 42111,
+      "sha256": "9f07443718cbaadceab40e3701c6123225c5fbde1b3041eddc1c8e539e3ae0a9"
+    },
+    {
+      "path": "board\\boardtest_pos3.json",
+      "bytes": 9259,
+      "sha256": "fcd16e1de2f176e526f4919aec778e077a16bc8042acdcf11df6536cf32957d4"
+    },
+    {
+      "path": "board\\boardtest_pos3.png",
+      "bytes": 517867,
+      "sha256": "c0986b5996e2d7d07a065475ed02e24a137039f17d67b2dd019017d539dd38f8"
+    },
+    {
+      "path": "board\\boardtest_pos3_calibdata.json",
+      "bytes": 2236,
+      "sha256": "b7248cec28c2252cafa8259c16b4e3b0d1a8381333cd07c5b6807e43d37d471b"
+    },
+    {
+      "path": "board1&2\\1.json",
+      "bytes": 885,
+      "sha256": "c49d4272e66f437b636223767a5f8e5e22e7ccc7bb496762f83c3e4bd77ea1df"
+    },
+    {
+      "path": "board1&2\\1.png",
+      "bytes": 140491,
+      "sha256": "8a35fea7be2239122e0617b1f1c4860698d859d5cbaf03e7fb96c3e2f9f9703c"
+    },
+    {
+      "path": "board1&2\\2.json",
+      "bytes": 886,
+      "sha256": "b4dbe587523276c3b07495db89d3dc80c6701ac4ed29a0f9d3bf0b7f3e222418"
+    },
+    {
+      "path": "board1&2\\2.png",
+      "bytes": 155061,
+      "sha256": "0f69026c15cd3c8fbb9c287612b78873c5e0bd7e0b65993a484900a83c06a7c2"
+    },
+    {
+      "path": "board2\\board2test_pos1.json",
+      "bytes": 16596,
+      "sha256": "34ba619a63ac824002d10e5090029dd1fc5fcb4002c64115d7b4a9301286a81f"
+    },
+    {
+      "path": "board2\\board2test_pos1.png",
+      "bytes": 568975,
+      "sha256": "7bd2e38f29bef215d5bf8bf96973a061dfa6a96ded04529c2f5083ee88d57a00"
+    },
+    {
+      "path": "board2\\board2test_pos1_calibdata.json",
+      "bytes": 4455,
+      "sha256": "7d485a8c90fae93caaa06dd397da7687bfd9e4d540f703b097452c0b5e6647fc"
+    },
+    {
+      "path": "board3\\board3test_0.json",
+      "bytes": 6912,
+      "sha256": "edebbc9da1a57f4026fd5d3377e4f2480587d2528cd41914c3961582e3d8e64f"
+    },
+    {
+      "path": "board3\\board3test_0.png",
+      "bytes": 652618,
+      "sha256": "e6de078e7261261ed5eeee992f5505eec0ecf60c4fc569aad8f21000866d15ca"
+    },
+    {
+      "path": "board3\\board3test_0_calibdata.json",
+      "bytes": 39154,
+      "sha256": "37ab2bd971b8e1555ed951639353349607a53cc3ed5e27aa1a1e1ca89823b395"
+    },
+    {
+      "path": "board3\\board3test_pos1.json",
+      "bytes": 27320,
+      "sha256": "d4b13f39cd43e4a46527cc0d6e7977ca33868df9f7f3a3c71641e73c2516e3ba"
+    },
+    {
+      "path": "board3\\board3test_pos1.png",
+      "bytes": 688979,
+      "sha256": "b583c2776810a69c6c98d59bc1519d8ea7dd566a15c213dfa912407cfcb6fa97"
+    },
+    {
+      "path": "board3\\board3test_pos1_calibdata.json",
+      "bytes": 43152,
+      "sha256": "ec49992ff3b39f06f34de8a2d61b415b7525b3c9483916628f4385c8400696ac"
+    },
+    {
+      "path": "board3\\board3test_pos2.json",
+      "bytes": 27309,
+      "sha256": "541a7b4e92276c45acde2eda2d5c58ea6bc828b23c5e694dd7f0d189d0bd0fde"
+    },
+    {
+      "path": "board3\\board3test_pos2.png",
+      "bytes": 595400,
+      "sha256": "39a3b11ec8e6fd4d43ba6abf0bd60c767e4648d7ae4627435891a5995795fa78"
+    },
+    {
+      "path": "board3\\board3test_pos2_calibdata.json",
+      "bytes": 42916,
+      "sha256": "167f3ddfa4ff06a570a15c897e82cf73b768fc529b3dd092de1884e9963d8a1b"
+    },
+    {
+      "path": "board3\\board3test_pos3.json",
+      "bytes": 14213,
+      "sha256": "76ee1e93d62f35ea70c0e12e6ac5d218f1c8332f7817a6dad7fc80b9037850ed"
+    },
+    {
+      "path": "board3\\board3test_pos3.png",
+      "bytes": 529754,
+      "sha256": "afadb85b119e49768ae350ea3f164c6286fa1554dfda2102f868ccca2e21b154"
+    },
+    {
+      "path": "board3\\board3test_pos3_calibdata.json",
+      "bytes": 21798,
+      "sha256": "8db011af63acdc1e9961f6c73ecf8fc3462a08dc0c26886e84f7370e4b52704e"
+    },
+    {
+      "path": "calibboard\\__init__.py",
+      "bytes": 1514,
+      "sha256": "1617f1022a94a46ee35b5535de9591a112b70940f0966d1722317a3d5d4e568a"
+    },
+    {
+      "path": "calibboard\\adaptive.py",
+      "bytes": 2978,
+      "sha256": "719a214a51a27cacbc394b87469e2c1cca782734bd9025fc8264025edfed7ac1"
+    },
+    {
+      "path": "calibboard\\calibration.py",
+      "bytes": 6976,
+      "sha256": "33766f397a4a83d9e684f22d8929911f676663dc9c1bf564bf124fcaf0a0a324"
+    },
+    {
+      "path": "calibboard\\camera_mapping.py",
+      "bytes": 8513,
+      "sha256": "c2945383e7f5be76736802ed96c22fa937e8e326219abc7227b34c03faf47798"
+    },
+    {
+      "path": "calibboard\\cli.py",
+      "bytes": 8688,
+      "sha256": "6ff20a689172fc1a5cab22e6b19caaa915fd33219d18f6298f9f24c769d19c7a"
+    },
+    {
+      "path": "calibboard\\codec.py",
+      "bytes": 7538,
+      "sha256": "d402d3cc49207216ed0c9e725b86445871ac51016788d1dc6bb3df7db5989f63"
+    },
+    {
+      "path": "calibboard\\decoder.py",
+      "bytes": 51358,
+      "sha256": "584232986ca95efe9989c72e3f83cd51dd4b7f885f516963ce8ccfc43b61c15a"
+    },
+    {
+      "path": "calibboard\\distortion_study.py",
+      "bytes": 19222,
+      "sha256": "72a982adb0a440b2d01ab0cef888d115c5ce54ee98e0f0852689b8c991f0b7ab"
+    },
+    {
+      "path": "calibboard\\generator.py",
+      "bytes": 11668,
+      "sha256": "dff58e0c47e534de5add63967a31e47bb8b45c395d3c85892668abb302179948"
+    },
+    {
+      "path": "calibboard\\gui.py",
+      "bytes": 63685,
+      "sha256": "addf357c57bf144a90f914759200f33222b55e5843fcc7e45abbfd4eabcd29a9"
+    },
+    {
+      "path": "calibboard\\ring_anchor.py",
+      "bytes": 264,
+      "sha256": "7906a037aa07ef09e659275968cce239021a459e3f73d4cd6fef740015f4d0e8"
+    },
+    {
+      "path": "calibboard\\ring_codec.py",
+      "bytes": 2989,
+      "sha256": "fc2f0dea1649369cbd95031618a4974cb16c72fb37ddc68194dce4c08c5bcc50"
+    },
+    {
+      "path": "calibboard\\simulator.py",
+      "bytes": 16690,
+      "sha256": "e490cbb44cb85f6cc48a13ef6f53318054b6e9cc199b52ef49c80285274479be"
+    },
+    {
+      "path": "CALIBRATION_GUIDE.md",
+      "bytes": 6240,
+      "sha256": "c849767ed0a8098a8525a75f775b32d27b86efeaa62c149b8ffec82a53ba9528"
+    },
+    {
+      "path": "examples\\delivery_demo.py",
+      "bytes": 5273,
+      "sha256": "8d749d410d9dae8cdbb8d96193eb3f376c54c25b702cecf5e036f283737abd53"
+    },
+    {
+      "path": "examples\\gui_smoke.py",
+      "bytes": 5044,
+      "sha256": "2074f2dc2f10fd8783b51c6cec644ea798f83dcd186efbc3aa31705750a9e933"
+    },
+    {
+      "path": "examples\\results\\board.json",
+      "bytes": 4702,
+      "sha256": "a6c837b70051c95f5eb21c2d6e60ff32b7a964c140e29cee2bb90d4c9320e43d"
+    },
+    {
+      "path": "examples\\results\\board.png",
+      "bytes": 173835,
+      "sha256": "bc33df48c770ed4f73b7fdc0cd08bac25372f9e3a33137e6276eab991d95fcce"
+    },
+    {
+      "path": "examples\\results\\calibration.json",
+      "bytes": 1185,
+      "sha256": "e47d881f6c60e01e236ed6936910e9c0b578e7ed46d344a8e701c2869507beed"
+    },
+    {
+      "path": "examples\\results\\camera_a.png",
+      "bytes": 98978,
+      "sha256": "9a93f42ae4240831cef131925d28df99cce93456d1194efe164d87ee2c308722"
+    },
+    {
+      "path": "examples\\results\\camera_b.png",
+      "bytes": 99216,
+      "sha256": "85fb805fda36b88442093b5466ccb26de97a71d664ac4ac7b8f8cba2848d8e4c"
+    },
+    {
+      "path": "examples\\results\\decoded_a.json",
+      "bytes": 16105,
+      "sha256": "868543855ba356724d222d2b59710c739d4f39e15e7ac607936e4c7bb63d239f"
+    },
+    {
+      "path": "examples\\results\\decoded_b.json",
+      "bytes": 16169,
+      "sha256": "7288af9d9797609d83e97071e556dabe601a41e9d57a8f0e74636661ff7c78f2"
+    },
+    {
+      "path": "examples\\results\\gui_board.json",
+      "bytes": 4702,
+      "sha256": "a6c837b70051c95f5eb21c2d6e60ff32b7a964c140e29cee2bb90d4c9320e43d"
+    },
+    {
+      "path": "examples\\results\\gui_board.png",
+      "bytes": 173835,
+      "sha256": "bc33df48c770ed4f73b7fdc0cd08bac25372f9e3a33137e6276eab991d95fcce"
+    },
+    {
+      "path": "examples\\results\\gui_mapping.json",
+      "bytes": 1130,
+      "sha256": "a9ed7088314b684bbdf6c3d691f6676ad4d418e302dbf1a73fa6725593f77b74"
+    },
+    {
+      "path": "examples\\results\\gui_points.json",
+      "bytes": 12624,
+      "sha256": "e970346ff9b9020509cd8dba22d0a10675841f588392b8662818932fd5da858b"
+    },
+    {
+      "path": "examples\\results\\gui_workflow_report.json",
+      "bytes": 242,
+      "sha256": "79eeaec0ff1336c530b5c07d299e3e65f71ba54707f06c018c8de9bb7c11d944"
+    },
+    {
+      "path": "examples\\results\\mapping.json",
+      "bytes": 1130,
+      "sha256": "a9ed7088314b684bbdf6c3d691f6676ad4d418e302dbf1a73fa6725593f77b74"
+    },
+    {
+      "path": "examples\\results\\points.json",
+      "bytes": 7577,
+      "sha256": "37e22d8abc28a53998d43b1b926493bef309d3537c31c76a1d976a8723157139"
+    },
+    {
+      "path": "examples\\results\\report.json",
+      "bytes": 460,
+      "sha256": "3ece6f3000487572da68118b8c822b6cc754bf5d23a360810e6505a7c152676b"
+    },
+    {
+      "path": "examples\\results\\transfer_check.json",
+      "bytes": 899,
+      "sha256": "c6ed64d9ec1b87a442b3eee6bda8aabf2a55a7a4be51b6a8fb06a17efd9f7629"
+    },
+    {
+      "path": "main.py",
+      "bytes": 77,
+      "sha256": "805ad7d927a10b1abc6836356d588257b0c7bd8ca2b26d5fd2f4be6e6dd7bd4d"
+    },
+    {
+      "path": "MANIFEST.in",
+      "bytes": 127,
+      "sha256": "7e1f0d7a30ee62439c6be42f5cfae3bd9e24e2c61bc751c8b07eec7e3bc6bb42"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 706,
+      "sha256": "ee23cefa1e07846f1d9f156bd5171d00238983c3fd45f6073ece51dec91f31d9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4185,
+      "sha256": "6650b97c015fdf84a00cb05b2588f5ad8155bb8e8558d0421b45e1e4f3bb5409"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "bytes": 246,
+      "sha256": "474a75f71ef4f725b00547b49e1205d263dd014f267e8f3a5e7b87da6030d7fd"
+    },
+    {
+      "path": "test_calibG\\left.json",
+      "bytes": 16596,
+      "sha256": "34ba619a63ac824002d10e5090029dd1fc5fcb4002c64115d7b4a9301286a81f"
+    },
+    {
+      "path": "test_calibG\\left.png",
+      "bytes": 568975,
+      "sha256": "7bd2e38f29bef215d5bf8bf96973a061dfa6a96ded04529c2f5083ee88d57a00"
+    },
+    {
+      "path": "test_calibG\\origin.json",
+      "bytes": 886,
+      "sha256": "b4dbe587523276c3b07495db89d3dc80c6701ac4ed29a0f9d3bf0b7f3e222418"
+    },
+    {
+      "path": "test_calibG\\origin.png",
+      "bytes": 155061,
+      "sha256": "0f69026c15cd3c8fbb9c287612b78873c5e0bd7e0b65993a484900a83c06a7c2"
+    },
+    {
+      "path": "test_calibG\\right.json",
+      "bytes": 16544,
+      "sha256": "9adcbe18f55c650aa2b1676ab7783fc9ae4093859f13c26022e24d0af13ffae7"
+    },
+    {
+      "path": "test_calibG\\right.png",
+      "bytes": 583104,
+      "sha256": "b64108cf2c3fc7ce6a26f40598b52bceec22af8c8d0025a639ef3ed46147f323"
+    },
+    {
+      "path": "tests\\test_adaptive.py",
+      "bytes": 529,
+      "sha256": "e42629bd347fa77b0a3dcf70cd8e69b6e7fbd0a4a308916bb2400ced2b66bd11"
+    },
+    {
+      "path": "tests\\test_calibration.py",
+      "bytes": 1570,
+      "sha256": "c3e2ee1bda4f7c75ba11f8922199256ed3f1695e08243db2c899dea1d0229c21"
+    },
+    {
+      "path": "tests\\test_camera_mapping.py",
+      "bytes": 5450,
+      "sha256": "bcd4ba02255eff5e918658a548eb6bcc59e52068dc7759dfeffa68aed4dbc89a"
+    },
+    {
+      "path": "tests\\test_codec.py",
+      "bytes": 957,
+      "sha256": "a8507296273948cbdb0eb19630ca8c215a40e9c3f7a6a105176f341e4a60a590"
+    },
+    {
+      "path": "tests\\test_delivery.py",
+      "bytes": 2359,
+      "sha256": "97a15cc788bff2b9e1506fb960c03d0596877e767a2d0a151c86440bc8cd212e"
+    },
+    {
+      "path": "tests\\test_distortion_study.py",
+      "bytes": 2422,
+      "sha256": "efe35792ee44c05304f7c9f8acfc16e2b2ae1d37cf78102f281ddc5fa602cfd3"
+    },
+    {
+      "path": "tests\\test_generator_decoder.py",
+      "bytes": 5745,
+      "sha256": "90427cd09edc18bbfb7fdbe68891da4ffc5fedeed002db3e9bf550794f0b03da"
+    },
+    {
+      "path": "tests\\test_gui.py",
+      "bytes": 851,
+      "sha256": "89de64d686a22eb8c15a29ba737f540e7e61f0164342db55ca2879173905cab9"
+    },
+    {
+      "path": "tests\\test_ring_target.py",
+      "bytes": 8736,
+      "sha256": "915e648ffc77a2237a4d005362ee4acdaa7d06944d2ef7c77fc625fde912287e"
+    },
+    {
+      "path": "tests\\test_simulator.py",
+      "bytes": 4578,
+      "sha256": "3283b2f5117e6e6562c7391b9e0de71b529076bd9eb2bced531573489b027ab6"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 7,
+      "sha256": "4ca8bbd3c595ee306226c6996b32b8d47a900217c55a7ed0cfc868ee444f34f1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "passed": true,
+  "checks": {
+    "enough_decoded_points": true,
+    "disjoint_decoded_ids": true,
+    "enough_mapping_inliers": true,
+    "calibration_error_below_0_5_px": true,
+    "transfer_error_below_0_5_px": true
+  },
+  "decoded_a": 56,
+  "decoded_b": 56,
+  "shared_decoded_ids": 0,
+  "calibration_max_error_px": 0.27588905598114194,
+  "transfer_max_error_px": 0.2264212336830918,
+  "matrix_pixel_space": "raw"
+}
